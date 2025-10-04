@@ -1,4 +1,4 @@
-INSERT INTO PRODUCT (ID, BRAND, CATEGORY, DESCRIPTION, IS_AVAILABLE, NAME, PRICE, QUANTITY, RELEASE_DATE) VALUES
+INSERT INTO PRODUCT (ID, BRAND, CATEGORY, DESCRIPTION, AVAILABLE, NAME, PRICE, QUANTITY, RELEASE_DATE) VALUES
 (1, 'Apple', 'Electronics', 'Latest model smartphone with OLED display', TRUE, 'iPhone 15', 45000, 25, DATE '2024-09-15'),
 (2, 'Samsung', 'Electronics', 'High-resolution AMOLED screen with 5G', TRUE, 'Galaxy S24', 42000, 30, DATE '2024-08-20'),
 (3, 'Nike', 'Fashion', 'Lightweight running shoes', TRUE, 'Air Zoom Pegasus', 2500, 100, DATE '2024-05-10'),
